@@ -1,0 +1,33 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual env
+venv/
+
+# notebooks
+notebook/
+notebooks/
+*.ipynb
+
+# artifacts
+artifact/
+artifacts/
+src/artifact/
+
+# datasets
+*.csv
+*.xlsx
+
+# env files
+.env
+
+# git
+.git
+.gitignore
+
+# OS files
+.DS_Store
+Thumbs.db
+
