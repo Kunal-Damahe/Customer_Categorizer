@@ -18,8 +18,8 @@ warnings.filterwarnings('ignore')
 load_dotenv()
 
 # Log environment variables
-print("MONGODB_URL:", os.getenv("MONGODB_URL"))
-print("MONGODB_URL_KEY:", os.getenv("MONGODB_URL"))
+# print("MONGODB_URL:", os.getenv("MONGODB_URL"))
+# print("MONGODB_URL_KEY:", os.getenv("MONGODB_URL"))
 
 app = FastAPI()
 
@@ -124,8 +124,8 @@ async def predictRouteClient(data: CustomerData):
 if __name__ == "__main__":
     import uvicorn
 
-    print("MONGODB_URL:", os.getenv("MONGODB_URL"))
-    print("MONGODB_URL_KEY:", os.getenv("MONGODB_URL_KEY"))
+    # print("MONGODB_URL:", os.getenv("MONGODB_URL"))
+    # print("MONGODB_URL_KEY:", os.getenv("MONGODB_URL_KEY"))
 
 
     uvicorn.run(app, host="127.0.0.1", port=APP_PORT)
